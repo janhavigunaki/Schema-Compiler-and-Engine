@@ -1,0 +1,6 @@
+{
+  "name": "Schema Compiler & Engine",
+  "description": "A multi-stage generative compiler pipeline that converts open-ended app descriptions into verified UI, API, DB, and Auth schemas with automatic self-repair, evaluation tools, and a live sandboxed runtime simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
